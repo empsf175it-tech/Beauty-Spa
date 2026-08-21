@@ -1,0 +1,370 @@
+/* ==========================================================================
+   ÉLYSÉEN SANCTUARY — RESPONSIVE DESIGN
+   Flawless layout behavior across Mobile, Tablet, Laptop, and Large Desktop.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Large Desktop Screens (1440px+)
+   -------------------------------------------------------------------------- */
+@media (min-width: 1440px) {
+  :root {
+    --container-max: 1400px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Standard Laptop / Small Desktop (max-width: 1200px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 1200px) {
+  .footer-top-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Tablet Landscape (max-width: 1024px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 1024px) {
+  .desktop-nav {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: flex;
+  }
+
+  .brand-story-grid,
+  .experience-showcase-grid,
+  .about-intro-grid,
+  .experience-architecture-grid,
+  .testimonial-praise-grid,
+  .contact-layout-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    text-align: center;
+  }
+
+  /* Center headings, section tags, and quotes on collapsed views */
+  h1, h2, h3, h4, h5, h6,
+  .section-title,
+  .section-header,
+  .section-header.text-left {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .section-tag {
+    display: flex;
+    justify-content: center;
+    margin-left: auto;
+    margin-right: auto;
+    width: fit-content;
+  }
+
+  .brand-story-quote {
+    border-left: none;
+    padding-left: 0;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .brand-story-floating-badge {
+    position: static;
+    margin-top: 1.5rem;
+    max-width: 100%;
+    text-align: center;
+  }
+
+  /* Center and limit visual image containers on collapsed views */
+  .brand-story-image-wrap,
+  .about-visual > div,
+  .experience-visual > div,
+  .experience-architecture-grid > div:last-child {
+    max-width: 560px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .experience-visual img,
+  .about-visual img,
+  .experience-architecture-grid img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .about-stats {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .philosophy-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.75rem;
+  }
+
+  .philosophy-card {
+    flex: 1 1 220px;
+    max-width: calc(33.333% - 1.25rem);
+  }
+
+  .member-benefits-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.75rem;
+  }
+
+  .benefit-card {
+    flex: 1 1 220px;
+    max-width: calc(33.333% - 1.25rem);
+  }
+
+  .team-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+  }
+
+  .team-card {
+    flex: 1 1 280px;
+    max-width: calc(50% - 1rem);
+  }
+
+  .treatment-subgroup-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+  }
+
+  .treatment-subgroup-grid .treatment-card {
+    flex: 1 1 320px;
+    max-width: calc(50% - 1rem);
+  }
+
+  .beauty-services-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+  }
+
+  .beauty-services-grid .treatment-card {
+    flex: 1 1 320px;
+    max-width: calc(50% - 1rem);
+  }
+
+  .wellness-pillars-grid,
+  .membership-plans-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+  }
+
+  .wellness-pillars-grid .treatment-card,
+  .membership-plans-grid .membership-card {
+    flex: 1 1 320px;
+    max-width: calc(50% - 1rem);
+  }
+
+  .split-category-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .split-category-panel {
+    min-height: 440px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Tablet Portrait & Large Mobile (max-width: 768px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 768px) {
+  :root {
+    --header-height: 76px;
+    --header-height-shrink: 68px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-group.full-width {
+    grid-column: span 1;
+  }
+
+  .hero-cta-group {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-cta-group .btn {
+    width: 100%;
+  }
+
+  .btn {
+    white-space: normal;
+    text-align: center;
+    max-width: 100%;
+  }
+
+  .btn-lg {
+    padding: 1rem 1.5rem;
+  }
+
+  .modal-container {
+    max-height: 95vh;
+    padding: 0;
+  }
+
+  .modal-header {
+    padding: 1.5rem 1.25rem 1rem 1.25rem;
+  }
+
+  .modal-body {
+    padding: 1.5rem 1.25rem;
+  }
+
+  .footer-top-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    gap: 0.75rem;
+  }
+
+  .modal-footer-nav {
+    flex-direction: column-reverse !important;
+    align-items: stretch !important;
+    gap: 0.75rem;
+  }
+
+  .modal-footer-nav div {
+    display: none;
+  }
+
+  .modal-footer-nav .btn {
+    width: 100% !important;
+  }
+
+  .menu-item-header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0.75rem;
+  }
+
+  .spa-menu-category-header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0.5rem;
+  }
+
+  .menu-item-desc {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .menu-item-options {
+    justify-content: center;
+  }
+
+  .contact-info-card h4 {
+    text-align: left;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Mobile Devices (max-width: 480px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 480px) {
+  .hero-section {
+    padding-top: calc(var(--header-height) + 1.5rem);
+    padding-bottom: 4rem;
+  }
+
+  .hero-title {
+    font-size: 2.35rem;
+  }
+
+  .section-padding {
+    padding-top: 3.5rem;
+    padding-bottom: 3.5rem;
+  }
+
+  .tab-btn {
+    padding: 0.6rem 1.1rem;
+    font-size: 0.75rem;
+  }
+
+  .treatments-grid,
+  .membership-plans-grid,
+  .team-grid,
+  .beauty-services-grid,
+  .wellness-pillars-grid,
+  .experience-features-list {
+    grid-template-columns: 1fr;
+  }
+
+  .team-grid,
+  .treatment-subgroup-grid,
+  .beauty-services-grid,
+  .wellness-pillars-grid,
+  .membership-plans-grid,
+  .philosophy-grid,
+  .member-benefits-grid {
+    display: grid;
+  }
+
+  .team-card,
+  .treatment-subgroup-grid .treatment-card,
+  .beauty-services-grid .treatment-card,
+  .wellness-pillars-grid .treatment-card,
+  .membership-plans-grid .membership-card,
+  .philosophy-card,
+  .benefit-card {
+    max-width: 100%;
+  }
+
+  .brand-title {
+    font-size: 1.1rem;
+    letter-spacing: 0.18em;
+  }
+
+  .brand-subtitle {
+    font-size: 0.52rem;
+  }
+
+  .brand-monogram {
+    width: 32px;
+    height: 32px;
+    font-size: 1rem;
+  }
+
+  .mobile-nav-drawer {
+    max-width: 100%;
+    padding: 5rem 1.5rem 2rem 1.5rem;
+  }
+
+  .mobile-nav-header {
+    top: 1.25rem;
+    left: 1.5rem;
+    right: 1.5rem;
+  }
+
+  .time-slots-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

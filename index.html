@@ -1,0 +1,1789 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ÉLYSÉEN SANCTUARY — Haute Beauté & Holistic Wellness Spa</title>
+  <meta name="description" content="Immerse in pure stillness and refined beauty. Élyséen Sanctuary is a world-class luxury beauty clinic, holistic spa, and wellness atelier offering bespoke facial rituals, therapeutic massages, and exclusive memberships.">
+  <meta name="keywords" content="luxury spa, haute beauty, holistic wellness, facial treatments, massage therapy, bespoke skincare, luxury spa membership, hydrotherapy">
+  <meta name="author" content="Élyséen Sanctuary">
+  
+  <!-- Open Graph / Social Metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ÉLYSÉEN SANCTUARY — Haute Beauté & Holistic Wellness">
+  <meta property="og:description" content="Where Stillness Meets Radiance. Experience world-class beauty rituals, therapeutic hydrotherapy, and holistic treatments.">
+  <meta property="og:image" content="assets/images/hero-spa.jpg">
+  <meta property="og:url" content="https://elyseen-sanctuary.com/">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- Schema.org JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "DaySpa",
+    "name": "Élyséen Sanctuary",
+    "image": "https://elyseen-sanctuary.com/assets/images/hero-spa.jpg",
+    "description": "Haute Beauté & Holistic Wellness Sanctuary providing bespoke facials, massage therapy, beauty rituals, and private hydrotherapy suites.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "742 Rue de la Sérénité",
+      "addressLocality": "Paris",
+      "postalCode": "75008",
+      "addressCountry": "FR"
+    },
+    "telephone": "+18004823597",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "08:00",
+        "closes": "21:00"
+      }
+    ],
+    "priceRange": "$$$$"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ==========================================================================
+       HEADER & NAVIGATION
+       ========================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <!-- Brand Wordmark -->
+      <a href="#home" class="brand-logo" aria-label="Élyséen Sanctuary Home">
+        <div class="brand-monogram">É</div>
+        <div class="brand-text-group">
+          <span class="brand-title">ÉLYSÉEN</span>
+          <span class="brand-subtitle">SANCTUARY</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav (Exact 8 Links + 1 Primary CTA) -->
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#treatments" class="nav-link">Treatments</a></li>
+          <li><a href="#spa-menu" class="nav-link">Spa Menu</a></li>
+          <li><a href="#beauty" class="nav-link">Beauty</a></li>
+          <li><a href="#wellness" class="nav-link">Wellness</a></li>
+          <li><a href="#membership" class="nav-link">Membership</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <button type="button" class="btn btn-primary btn-sm js-book-trigger" data-treatment="24K Cellular Gold Radiance Facial">
+          Book Appointment
+        </button>
+      </nav>
+
+      <!-- Mobile Hamburger Button -->
+      <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Navigation Menu" aria-expanded="false">
+        <span class="menu-line"></span>
+        <span class="menu-line"></span>
+        <span class="menu-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer & Backdrop -->
+  <div class="mobile-nav-backdrop" id="mobileNavBackdrop"></div>
+  <aside class="mobile-nav-drawer" id="mobileNavDrawer" aria-label="Mobile Navigation">
+    <div class="mobile-nav-header">
+      <a href="#home" class="brand-logo" aria-label="Élyséen Sanctuary Home">
+        <div class="brand-monogram">É</div>
+        <div class="brand-text-group">
+          <span class="brand-title">ÉLYSÉEN</span>
+          <span class="brand-subtitle">SANCTUARY</span>
+        </div>
+      </a>
+      <button type="button" class="mobile-nav-close-btn" id="mobileMenuCloseBtn" aria-label="Close Navigation Menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <div class="mobile-nav-list">
+      <a href="#home" class="mobile-nav-link active">Home</a>
+      <a href="#about" class="mobile-nav-link">About</a>
+      <a href="#treatments" class="mobile-nav-link">Treatments</a>
+      <a href="#spa-menu" class="mobile-nav-link">Spa Menu</a>
+      <a href="#beauty" class="mobile-nav-link">Beauty</a>
+      <a href="#wellness" class="mobile-nav-link">Wellness</a>
+      <a href="#membership" class="mobile-nav-link">Membership</a>
+      <a href="#contact" class="mobile-nav-link">Contact</a>
+    </div>
+    <div class="mobile-nav-footer">
+      <button type="button" class="btn btn-primary js-book-trigger" style="width: 100%;">
+        Book Appointment
+      </button>
+      <p style="font-size: 0.8rem; color: var(--text-muted); text-align: center;">
+        Concierge Line: +1 (800) 482-3597
+      </p>
+    </div>
+  </aside>
+
+  <!-- ==========================================================================
+       MAIN CONTENT (SINGLE PAGE SPA EXPERIENCE)
+       ========================================================================== -->
+  <main id="mainContent">
+
+    <!-- ========================================================================
+         HOME SECTION (EXACTLY 7 SUBSECTIONS)
+         ======================================================================== -->
+    <div id="home">
+      <!-- HOME 1: HERO -->
+      <section class="hero-section" id="hero">
+        <div class="hero-background-wrap">
+          <img src="assets/images/hero-spa.jpg" alt="Élyséen Sanctuary Luxury Reflection Pool and Spa Architecture" class="hero-bg-image">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content reveal-fade">
+          <div class="hero-badge-wrap">
+            <span class="hero-badge-dot"></span>
+            <span class="hero-badge-text">Haute Beauté & Holistic Wellness Sanctuary</span>
+          </div>
+          <h1 class="hero-title">Where Stillness Meets <em>Radiance</em></h1>
+          <p class="hero-description">
+            Step beyond the rush of time into an architecture of pure serenity. Bespoke botanical skincare, restorative thermal therapies, and master touch designed to renew mind, body, and spirit.
+          </p>
+          <div class="hero-cta-group">
+            <button type="button" class="btn btn-gold btn-lg js-book-trigger" data-treatment="24K Cellular Gold Radiance Facial">
+              Book Appointment
+            </button>
+            <a href="#treatments" class="btn btn-outline-white btn-lg">
+              Explore Treatments
+            </a>
+          </div>
+        </div>
+        <a href="#brand-story" class="hero-scroll-indicator" aria-label="Scroll to discover our story">
+          <span>Discover</span>
+          <div class="scroll-mouse">
+            <div class="scroll-wheel"></div>
+          </div>
+        </a>
+      </section>
+
+      <!-- HOME 2: INTRO / BRAND STORY -->
+      <section class="section-padding bg-primary" id="brand-story">
+        <div class="container">
+          <div class="brand-story-grid">
+            <div class="brand-story-content reveal-fade">
+              <span class="section-tag">The Sanctuary Ethos</span>
+              <h2 class="section-title">An Artisanal Philosophy of <em>Refined Stillness</em></h2>
+              <p>
+                Founded upon the timeless belief that true beauty emerges from deep inner harmony, Élyséen Sanctuary merges French botanical elegance with advanced clinical cellular therapy.
+              </p>
+              <div class="brand-story-quote">
+                "We do not merely administer treatments; we orchestrate an unhurried ritual where the senses awaken and the soul regains its natural equilibrium."
+              </div>
+              <p>
+                Every touch is deliberate. Every formulation is freshly blended from rare wild-harvested botanicals and clinical actives to honor your personal rhythm.
+              </p>
+              <div style="margin-top: 2rem;">
+                <a href="#about" class="btn-link">
+                  <span>Discover Our Story & Masters</span>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+              </div>
+            </div>
+            <div class="brand-story-visual reveal-fade">
+              <div class="brand-story-image-wrap">
+                <img src="assets/images/master-aesthetician.jpg" alt="Master Aesthetician formulating bespoke botanical skincare at Élyséen Sanctuary">
+              </div>
+              <div class="brand-story-floating-badge">
+                <div class="badge-number">100%</div>
+                <div class="badge-label">Personalized Clinical & Botanical Formulations</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOME 3: SIGNATURE TREATMENTS -->
+      <section class="section-padding bg-secondary" id="signature-treatments">
+        <div class="container">
+          <div class="section-header reveal-fade">
+            <span class="section-tag">Curated Mastery</span>
+            <h2 class="section-title">Signature <em>Sanctuary Rituals</em></h2>
+            <p class="section-description">
+              Our most celebrated therapies, meticulously crafted to restore vitality, smooth tension, and awaken radiant cellular glow.
+            </p>
+          </div>
+
+          <div class="treatments-grid">
+            <!-- Signature Card 1 -->
+            <div class="treatment-card reveal-up">
+              <div class="treatment-image-wrap">
+                <img src="assets/images/facial-ritual.jpg" alt="24K Cellular Gold Radiance Facial Ritual">
+                <span class="card-badge">Signature Icon</span>
+              </div>
+              <div class="treatment-content">
+                <span class="treatment-category">Facial Couture</span>
+                <h3 class="treatment-name">24K Cellular Gold Radiance</h3>
+                <p class="treatment-desc">
+                  Bioactive 24-karat gold flakes, botanical stem cells, and cryogenic sculpting for an immediate luminous lift and cellular renewal.
+                </p>
+                <div class="treatment-meta">
+                  <div class="treatment-duration">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                    <span>90 Minutes</span>
+                  </div>
+                  <div class="treatment-price">$380</div>
+                </div>
+                <button type="button" class="btn btn-secondary btn-sm js-book-trigger" data-treatment="24K Cellular Gold Radiance">
+                  Reserve Ritual
+                </button>
+              </div>
+            </div>
+
+            <!-- Signature Card 2 -->
+            <div class="treatment-card reveal-up">
+              <div class="treatment-image-wrap">
+                <img src="assets/images/massage-ritual.jpg" alt="Volcanic Basalt and Warm Amber Massage">
+                <span class="card-badge">Deep Restoration</span>
+              </div>
+              <div class="treatment-content">
+                <span class="treatment-category">Therapeutic Body</span>
+                <h3 class="treatment-name">Volcanic Basalt & Amber</h3>
+                <p class="treatment-desc">
+                  Heated basalt river stones anointed with wild neroli and Moroccan amber balm to release deep fascial tension and calm the nervous system.
+                </p>
+                <div class="treatment-meta">
+                  <div class="treatment-duration">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                    <span>90 Minutes</span>
+                  </div>
+                  <div class="treatment-price">$340</div>
+                </div>
+                <button type="button" class="btn btn-secondary btn-sm js-book-trigger" data-treatment="Volcanic Basalt & Amber">
+                  Reserve Ritual
+                </button>
+              </div>
+            </div>
+
+            <!-- Signature Card 3 -->
+            <div class="treatment-card reveal-up">
+              <div class="treatment-image-wrap">
+                <img src="assets/images/hydrotherapy-bath.jpg" alt="Rose Quartz & Silk Cocoon Body Polish">
+                <span class="card-badge">Skin Alchemy</span>
+              </div>
+              <div class="treatment-content">
+                <span class="treatment-category">Body Alchemy</span>
+                <h3 class="treatment-name">Rose Quartz & Silk Cocoon</h3>
+                <p class="treatment-desc">
+                  Crushed pearl and French pink clay body exfoliation followed by warm silk protein glaze and private hydrotherapy mineral immersion.
+                </p>
+                <div class="treatment-meta">
+                  <div class="treatment-duration">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                    <span>75 Minutes</span>
+                  </div>
+                  <div class="treatment-price">$295</div>
+                </div>
+                <button type="button" class="btn btn-secondary btn-sm js-book-trigger" data-treatment="Rose Quartz & Silk Cocoon">
+                  Reserve Ritual
+                </button>
+              </div>
+            </div>
+
+            <!-- Signature Card 4 -->
+            <div class="treatment-card reveal-up">
+              <div class="treatment-image-wrap">
+                <img src="assets/images/beauty-couture.jpg" alt="Japanese Trichology & Scalp Elixir">
+                <span class="card-badge">Holistic Trichology</span>
+              </div>
+              <div class="treatment-content">
+                <span class="treatment-category">Beauty Atelier</span>
+                <h3 class="treatment-name">Japanese Scalp & Hair Elixir</h3>
+                <p class="treatment-desc">
+                  Head spa shiatsu pressure points, warm organic camellia oil steam, ultrasonic scalp detox, and customized botanical blow-dry styling.
+                </p>
+                <div class="treatment-meta">
+                  <div class="treatment-duration">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                    <span>60 Minutes</span>
+                  </div>
+                  <div class="treatment-price">$240</div>
+                </div>
+                <button type="button" class="btn btn-secondary btn-sm js-book-trigger" data-treatment="Japanese Scalp & Hair Elixir">
+                  Reserve Ritual
+                </button>
+              </div>
+            </div>
+
+            <!-- Signature Card 5 -->
+            <div class="treatment-card reveal-up">
+              <div class="treatment-image-wrap">
+                <img src="assets/images/wellness-sanctuary.jpg" alt="Tibetan Soundwave and Somatic Sleep Ritual">
+                <span class="card-badge">Vibrational Healing</span>
+              </div>
+              <div class="treatment-content">
+                <span class="treatment-category">Holistic Wellness</span>
+                <h3 class="treatment-name">Tibetan Soundwave & Sleep</h3>
+                <p class="treatment-desc">
+                  Vibrational acoustic massage using hand-hammered Himalayan singing bowls on somatic points, paired with dry flotation and organic chamomile sleep balm.
+                </p>
+                <div class="treatment-meta">
+                  <div class="treatment-duration">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                    <span>75 Minutes</span>
+                  </div>
+                  <div class="treatment-price">$285</div>
+                </div>
+                <button type="button" class="btn btn-secondary btn-sm js-book-trigger" data-treatment="Tibetan Soundwave & Sleep">
+                  Reserve Ritual
+                </button>
+              </div>
+            </div>
+
+            <!-- Signature Card 6 -->
+            <div class="treatment-card reveal-up">
+              <div class="treatment-image-wrap">
+                <img src="assets/images/specialized-skincare.jpg" alt="Cellular Hydro-Oxygen Skin Infusion">
+                <span class="card-badge">High-Definition Skincare</span>
+              </div>
+              <div class="treatment-content">
+                <span class="treatment-category">Haute Beauté</span>
+                <h3 class="treatment-name">Cellular Hydro-Oxygen Infusion</h3>
+                <p class="treatment-desc">
+                  Hyperbaric oxygen delivery of low-molecular-weight hyaluronic acid, plant peptides, and Swiss alpine stem cells to instantly plump, lift, and revitalize skin.
+                </p>
+                <div class="treatment-meta">
+                  <div class="treatment-duration">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                    <span>90 Minutes</span>
+                  </div>
+                  <div class="treatment-price">$360</div>
+                </div>
+                <button type="button" class="btn btn-secondary btn-sm js-book-trigger" data-treatment="Cellular Hydro-Oxygen Infusion">
+                  Reserve Ritual
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOME 4: SPA EXPERIENCE -->
+      <section class="section-padding bg-primary" id="spa-experience">
+        <div class="container">
+          <div class="experience-showcase-grid">
+            <div class="experience-visual reveal-fade">
+              <div style="aspect-ratio: 16/10; border-radius: var(--radius-sm); overflow: hidden; box-shadow: var(--shadow-lg); border: 1px solid var(--border-subtle);">
+                <img src="assets/images/prive-lounge.jpg" alt="Private hydrotherapy and travertine sanctuary courtyard at Élyséen Spa">
+              </div>
+            </div>
+            <div class="experience-content reveal-fade">
+              <span class="section-tag">Sanctuary Architecture</span>
+              <h2 class="section-title">The Immersive <em>Spa Sanctuary</em></h2>
+              <p>
+                Designed as a serene refuge from the demands of modern life, our sanctuary pairs soundproof travertine suites with tailored micro-climates, bespoke olfactory notes, and private thermal mineral baths.
+              </p>
+              
+              <div class="experience-features-list">
+                <div class="experience-feature-item">
+                  <div class="experience-feature-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                  </div>
+                  <h4 class="experience-feature-title">Private Suites</h4>
+                  <p class="experience-feature-desc">Acoustically isolated rooms featuring heated therapy tables and private steam showers.</p>
+                </div>
+
+                <div class="experience-feature-item">
+                  <div class="experience-feature-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                  </div>
+                  <h4 class="experience-feature-title">Aroma-Apothecary</h4>
+                  <p class="experience-feature-desc">Cold-pressed custom botanical tinctures tailored to your circadian rhythm.</p>
+                </div>
+
+                <div class="experience-feature-item">
+                  <div class="experience-feature-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg>
+                  </div>
+                  <h4 class="experience-feature-title">Sound Frequency</h4>
+                  <p class="experience-feature-desc">Vibrational acoustic soundscapes tuned to theta frequencies for deep nervous reset.</p>
+                </div>
+
+                <div class="experience-feature-item">
+                  <div class="experience-feature-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                  </div>
+                  <h4 class="experience-feature-title">Master Therapists</h4>
+                  <p class="experience-feature-desc">Practitioners with over a decade of international aesthetic and somatic training.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOME 5: BEAUTY + WELLNESS SPLIT -->
+      <section class="section-padding bg-secondary" id="beauty-wellness-split">
+        <div class="container">
+          <div class="section-header reveal-fade">
+            <span class="section-tag">Dual Disciplines</span>
+            <h2 class="section-title">Two Worlds of <em>Excellence</em></h2>
+            <p class="section-description">
+              Whether curating high-definition skin luminosity or sinking into holistic body restoration, choose your dedicated sanctuary pathway.
+            </p>
+          </div>
+
+          <div class="split-category-grid">
+            <!-- Panel 1: Haute Beauty -->
+            <a href="#beauty" class="split-category-panel reveal-up">
+              <div class="split-category-bg">
+                <img src="assets/images/haute-beauty-salon.jpg" alt="Haute Beauty Skincare and Hair Atelier">
+              </div>
+              <div class="split-category-overlay"></div>
+              <div class="split-category-content">
+                <span class="split-category-tag">L'Atelier de Beauté</span>
+                <h3 class="split-category-title">Haute Beauty</h3>
+                <p class="split-category-desc">
+                  Clinical facials, micro-sculpting, Japanese scalp trichology, and couture non-toxic manicures designed for effortless radiance.
+                </p>
+                <span class="btn btn-white btn-sm">Explore Beauty</span>
+              </div>
+            </a>
+
+            <!-- Panel 2: Holistic Wellness -->
+            <a href="#wellness" class="split-category-panel reveal-up">
+              <div class="split-category-bg">
+                <img src="assets/images/holistic-wellness-meditation.jpg" alt="Holistic Wellness and Mind-Body Relaxation Suite">
+              </div>
+              <div class="split-category-overlay"></div>
+              <div class="split-category-content">
+                <span class="split-category-tag">Le Sanctuaire Holistique</span>
+                <h3 class="split-category-title">Holistic Wellness</h3>
+                <p class="split-category-desc">
+                  Deep neuromuscular massages, private thermal mineral suites, sound frequency baths, and somatic decompression.
+                </p>
+                <span class="btn btn-white btn-sm">Explore Wellness</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOME 6: MEMBERSHIP / TESTIMONIAL -->
+      <section class="section-padding bg-primary" id="home-membership-praise">
+        <div class="container">
+          <div class="testimonial-praise-grid">
+            <div class="editorial-quote-box reveal-fade">
+              <div class="quote-symbol">“</div>
+              <p class="editorial-quote-text">
+                An hour at Élyséen feels like a complete reset for the soul. The attention to acoustic silence, custom botanicals, and therapist mastery is unmatched anywhere in Paris or New York.
+              </p>
+              <div class="quote-author-info">
+                <img src="assets/images/clara-vance.jpg" alt="Clara Vance-Delacroix" class="quote-author-img">
+                <div>
+                  <div class="quote-author-name">Clara Vance-Delacroix</div>
+                  <div class="quote-author-role">Architectural Digest Contributing Editor • Privé Member</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="prive-teaser-box reveal-fade" style="background-color: var(--bg-card); padding: clamp(2rem, 4vw, 3rem); border-radius: var(--radius-sm); border: 1px solid var(--border-subtle); text-align: center;">
+              <span class="section-tag no-after">The Privé Circle</span>
+              <h3 style="font-size: 1.8rem; margin-bottom: 1rem;">Exclusive Sanctuary Membership</h3>
+              <p style="font-size: 0.92rem; margin-bottom: 1.5rem;">
+                Immerse in an ongoing rhythm of renewal. Privé members enjoy monthly signature therapies, private thermal suite access, bespoke formulation gifts, and 24-hour priority reservations.
+              </p>
+              <div style="margin-bottom: 2rem;">
+                <div style="font-family: var(--font-serif-display); font-size: 2.2rem; font-weight: 600; color: var(--gold-dark);">
+                  From $290 <span style="font-size: 0.85rem; font-family: var(--font-sans); color: var(--text-muted); font-weight: 400;">/ month</span>
+                </div>
+              </div>
+              <a href="#membership" class="btn btn-primary" style="width: 100%;">
+                Explore Memberships
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOME 7: FINAL HOME CTA -->
+      <section class="section-padding" id="home-final-cta">
+        <div class="container">
+          <div class="home-final-cta-box reveal-fade">
+            <span class="section-tag" style="color: var(--gold-light);">Your Ritual Awaits</span>
+            <h2>Make Time for <em>Stillness</em></h2>
+            <p>
+              Allow yourself the luxury of unhurried presence. Reserve your bespoke ritual or consult with our master concierge today.
+            </p>
+            <div style="display: flex; gap: 1.25rem; justify-content: center; flex-wrap: wrap;">
+              <button type="button" class="btn btn-gold btn-lg js-book-trigger">
+                Book Appointment
+              </button>
+              <a href="#contact" class="btn btn-outline-white btn-lg">
+                Contact Concierge
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ========================================================================
+         ABOUT SECTION (EXACTLY 5 SUBSECTIONS)
+         ======================================================================== -->
+    <section class="section-padding bg-secondary" id="about">
+      <div class="container">
+        <!-- ABOUT 1: BRAND INTRODUCTION -->
+        <div class="section-header reveal-fade" id="about-intro">
+          <span class="section-tag">Maison Élyséen</span>
+          <h2 class="section-title">The Origin of <em>Mindful Luxury</em></h2>
+          <p class="section-description">
+            Born from a desire to elevate wellness from routine maintenance to a sacred personal art form, Élyséen represents the pinnacle of contemporary spa culture.
+          </p>
+        </div>
+
+        <div class="about-intro-grid" style="margin-bottom: 5rem;">
+          <div class="about-visual reveal-fade">
+            <div style="border-radius: var(--radius-sm); overflow: hidden; box-shadow: var(--shadow-md); border: 1px solid var(--border-subtle);">
+              <img src="assets/images/maison-elyseen-treatment.jpg" alt="Maison Élyséen treatment session in progress">
+            </div>
+          </div>
+          <div class="about-content reveal-fade">
+            <h3 style="font-size: 1.8rem; margin-bottom: 1rem;">A Sanctuary Built on Precision & Peace</h3>
+            <p style="margin-bottom: 1.25rem;">
+              Located in the cultural hearts of Paris and New York, our ateliers provide an acoustic sanctuary where ambient noise is replaced with therapeutic silence and natural resonance.
+            </p>
+            <p style="margin-bottom: 1.25rem;">
+              We believe true rejuvenation cannot be rushed. Each appointment begins with an herbal hydration ceremony and a personalized somatic diagnostic to calibrate your treatment precisely to your body’s needs.
+            </p>
+            <p style="margin-bottom: 1.5rem;">
+              Our dedicated staff consists of highly trained dermal artisans and somatic therapists who undergo years of specialized training in global wellness traditions. From the temperature of our hand-woven organic linens to the custom-tailored acoustics in our private suites, every detail is engineered to soothe. We collaborate directly with organic chemists and botanical growers to formulate freshly active spa elixirs. This meticulous devotion to details ensures your time with us is a transformative sensory journey.
+            </p>
+            <div class="about-stats" style="display: flex; gap: 2rem;">
+              <div>
+                <strong style="font-family: var(--font-serif-display); font-size: 2rem; color: var(--gold-dark); display: block;">15+</strong>
+                <span style="font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase;">Years of Mastery</span>
+              </div>
+              <div>
+                <strong style="font-family: var(--font-serif-display); font-size: 2rem; color: var(--gold-dark); display: block;">100%</strong>
+                <span style="font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase;">Organic Active Botanicals</span>
+              </div>
+              <div>
+                <strong style="font-family: var(--font-serif-display); font-size: 2rem; color: var(--gold-dark); display: block;">12</strong>
+                <span style="font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase;">Private Suites</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ABOUT 2: OUR PHILOSOPHY (4 PILLARS) -->
+        <div style="margin-bottom: 5rem;" id="about-philosophy">
+          <div class="section-header reveal-fade">
+            <span class="section-tag">Core Principles</span>
+            <h2 class="section-title">The Four Pillars of <em>Élyséen Care</em></h2>
+          </div>
+          <div class="philosophy-grid">
+            <div class="philosophy-card reveal-up">
+              <span class="pillar-num">Pillar I</span>
+              <h4 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Botanical Purity</h4>
+              <p style="font-size: 0.9rem;">Clean, wild-harvested French flora and biocompatible phytonutrients formulated free from synthetic fillers.</p>
+            </div>
+            <div class="philosophy-card reveal-up">
+              <span class="pillar-num">Pillar II</span>
+              <h4 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Cellular Renewal</h4>
+              <p style="font-size: 0.9rem;">Modern dermatological protocols integrating micro-currents, LED wavelength therapy, and cryogenic cooling.</p>
+            </div>
+            <div class="philosophy-card reveal-up">
+              <span class="pillar-num">Pillar III</span>
+              <h4 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Somatic Synchrony</h4>
+              <p style="font-size: 0.9rem;">Restoring the delicate dialogue between muscle fascia, breath rhythms, and autonomic nervous relaxation.</p>
+            </div>
+            <div class="philosophy-card reveal-up">
+              <span class="pillar-num">Pillar IV</span>
+              <h4 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Sacred Stillness</h4>
+              <p style="font-size: 0.9rem;">An acoustic architecture designed with zero phone intrusion, allowing full restoration of mental clarity.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ABOUT 3: THE EXPERIENCE -->
+        <div class="experience-architecture-grid" style="margin-bottom: 5rem;" id="about-experience">
+          <div class="reveal-fade">
+            <span class="section-tag">Sensory Design</span>
+            <h2 class="section-title">The Architecture of <em>Calm</em></h2>
+            <p style="margin-bottom: 1.25rem;">
+              Every stone, drapery, and acoustic detail at Élyséen is intentional. Crafted with natural Italian travertine, white oak, and soft linen, the tactile environment grounds the senses upon arrival.
+            </p>
+            <p>
+              Our custom olfactory profile—steeped with top notes of bergamot, heart of wild neroli, and a grounding base of amber resin—stimulates immediate parasympathetic relaxation.
+            </p>
+          </div>
+          <div class="reveal-fade" style="border-radius: var(--radius-sm); overflow: hidden; box-shadow: var(--shadow-md); border: 1px solid var(--border-subtle);">
+            <img src="assets/images/sensory-design.jpg" alt="Natural stone plunge pool with hanging macrame wall decor and leaf shadows">
+          </div>
+        </div>
+
+        <!-- ABOUT 4: EXPERTS / TEAM -->
+        <div style="margin-bottom: 5rem;" id="about-team">
+          <div class="section-header reveal-fade">
+            <span class="section-tag">Master Practitioners</span>
+            <h2 class="section-title">Curators of <em>Your Care</em></h2>
+            <p class="section-description">
+              Our practitioners are internationally trained doctors of aesthetic skincare, master somatic masseurs, and holistic vibrational alchemists.
+            </p>
+          </div>
+          <div class="team-grid">
+            <div class="team-card reveal-up">
+              <div class="team-image-wrap">
+                <img src="assets/images/genevieve-laurent.jpg" alt="Dr. Geneviève Laurent, Lead Aesthetic Director" style="object-position: center 15%;">
+              </div>
+              <div class="team-content">
+                <span class="team-specialty">Cellular Skincare</span>
+                <h3 class="team-name">Dr. Geneviève Laurent</h3>
+                <p class="team-title">Lead Aesthetic Physician & Director</p>
+                <p class="team-bio">18 years of clinical dermatology and botanical formulation across Paris and Zurich, pioneering non-invasive facial lifting.</p>
+              </div>
+            </div>
+
+            <div class="team-card reveal-up">
+              <div class="team-image-wrap">
+                <img src="assets/images/kenzo-takahashi.jpg" alt="Kenzo Takahashi performing neuromuscular massage therapy">
+              </div>
+              <div class="team-content">
+                <span class="team-specialty">Neuromuscular Release</span>
+                <h3 class="team-name">Kenzo Takahashi</h3>
+                <p class="team-title">Master Somatic Practitioner</p>
+                <p class="team-bio">Trained in Kyoto and Geneva, Kenzo harmonizes eastern meridian acupressure with western myofascial decompression.</p>
+              </div>
+            </div>
+
+            <div class="team-card reveal-up">
+              <div class="team-image-wrap">
+                <img src="assets/images/helene-de-montmirail.jpg" alt="Hélène de Montmirail conducting Tibetan Sound and Aroma Therapy session">
+              </div>
+              <div class="team-content">
+                <span class="team-specialty">Acoustic & Aroma Therapy</span>
+                <h3 class="team-name">Hélène de Montmirail</h3>
+                <p class="team-title">Holistic Aroma-Alchemist</p>
+                <p class="team-bio">Master herbalist specializing in bespoke olfactory profiles, Tibetan brass bowl harmonics, and nervous system regulation.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ABOUT 5: ABOUT CTA -->
+        <div class="home-final-cta-box reveal-fade" id="about-cta">
+          <span class="section-tag" style="color: var(--gold-light);">Experience Élyséen</span>
+          <h2>Begin Your <em>Sanctuary Journey</em></h2>
+          <p>Book a personalized aesthetic consultation or thermal therapy session with our master team.</p>
+          <button type="button" class="btn btn-gold btn-lg js-book-trigger">
+            Reserve Appointment
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         TREATMENTS SECTION (EXACTLY 5 SUBSECTIONS)
+         ======================================================================== -->
+    <section class="section-padding bg-primary" id="treatments">
+      <div class="container">
+        <!-- TREATMENTS 1: INTRODUCTION -->
+        <div class="section-header reveal-fade" id="treatments-intro">
+          <span class="section-tag">Haute Protocol</span>
+          <h2 class="section-title">Bespoke <em>Treatment Collections</em></h2>
+          <p class="section-description">
+            Each protocol is calibrated precisely to your skin biome and somatic state, integrating active botanicals with clinical precision.
+          </p>
+        </div>
+
+        <!-- TREATMENTS 2: FACIAL TREATMENTS -->
+        <div style="margin-bottom: 4.5rem;" id="treatments-facial">
+          <div style="border-bottom: 1px solid var(--border-medium); padding-bottom: 0.75rem; margin-bottom: 2rem;">
+            <h3 style="font-size: 1.6rem; color: var(--gold-dark);">I. Regenerative Facial Rituals</h3>
+          </div>
+          <div class="treatment-subgroup-grid">
+            <div class="treatment-card reveal-up">
+              <div class="treatment-image-wrap">
+                <img src="assets/images/24k-gold-lifting.jpg" alt="Woman receiving a 24K Cellular Gold Lifting facial treatment">
+              </div>
+              <div class="treatment-content">
+                <h3 class="treatment-name">24K Cellular Gold Lifting</h3>
+                <p class="treatment-desc">Bioactive gold leaf infusion with micro-current muscle contouring for instantaneous lift and radiance.</p>
+                <div class="treatment-meta">
+                  <span class="treatment-duration">90 min</span>
+                  <span class="treatment-price">$380</span>
+                </div>
+                <button type="button" class="btn btn-secondary btn-sm js-book-trigger" data-treatment="24K Cellular Gold Lifting">Book Facial</button>
+              </div>
+            </div>
+
+            <div class="treatment-card reveal-up">
+              <div class="treatment-image-wrap">
+                <img src="assets/images/hyperbaric-oxygen.jpg" alt="Woman smiling with facial treatment cream applied to her face">
+              </div>
+              <div class="treatment-content">
+                <h3 class="treatment-name">Hyperbaric Oxygen & Marine Collagen</h3>
+                <p class="treatment-desc">Pure pressurized medical oxygen infused with low-molecular hyaluronic acid and marine peptides.</p>
+                <div class="treatment-meta">
+                  <span class="treatment-duration">75 min</span>
+                  <span class="treatment-price">$310</span>
+                </div>
+                <button type="button" class="btn btn-secondary btn-sm js-book-trigger" data-treatment="Hyperbaric Oxygen & Marine Collagen">Book Facial</button>
+              </div>
+            </div>
+
+            <div class="treatment-card reveal-up">
+              <div class="treatment-image-wrap">
+                <img src="assets/images/bio-botanical-peel.jpg" alt="Woman applying a botanical body peel treatment product to her arm">
+              </div>
+              <div class="treatment-content">
+                <h3 class="treatment-name">Bio-Botanical Enzyme Radiance Peel</h3>
+                <p class="treatment-desc">Gentle fruit acid enzymes, cold-pressed rosehip seed oil, and soothing lavender hydro-mist.</p>
+                <div class="treatment-meta">
+                  <span class="treatment-duration">60 min</span>
+                  <span class="treatment-price">$260</span>
+                </div>
+                <button type="button" class="btn btn-secondary btn-sm js-book-trigger" data-treatment="Bio-Botanical Enzyme Radiance Peel">Book Facial</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TREATMENTS 3: BODY TREATMENTS -->
+        <div style="margin-bottom: 4.5rem;" id="treatments-body">
+          <div style="border-bottom: 1px solid var(--border-medium); padding-bottom: 0.75rem; margin-bottom: 2rem;">
+            <h3 style="font-size: 1.6rem; color: var(--gold-dark);">II. Restorative Body Therapies</h3>
+          </div>
+          <div class="treatment-subgroup-grid">
+            <div class="treatment-card reveal-up">
+              <div class="treatment-image-wrap">
+                <img src="assets/images/thermal-basalt-stone.jpg" alt="Person receiving hot stone massage therapy on their back">
+              </div>
+              <div class="treatment-content">
+                <h3 class="treatment-name">Thermal Basalt & Amber Stone Ritual</h3>
+                <p class="treatment-desc">Heated volcanic stones massaged with warm amber resin and frankincense to release deep fascial tension.</p>
+                <div class="treatment-meta">
+                  <span class="treatment-duration">90 min</span>
+                  <span class="treatment-price">$340</span>
+                </div>
+                <button type="button" class="btn btn-secondary btn-sm js-book-trigger" data-treatment="Thermal Basalt & Amber Stone Ritual">Book Body Therapy</button>
+              </div>
+            </div>
+
+            <div class="treatment-card reveal-up">
+              <div class="treatment-image-wrap">
+                <img src="assets/images/rose-quartz-silk-cocoon.jpg" alt="Person receiving rose quartz crystal facial roller massage">
+              </div>
+              <div class="treatment-content">
+                <h3 class="treatment-name">Rose Quartz & Silk Cocoon Wrap</h3>
+                <p class="treatment-desc">Crushed pearl scrub, thermal silk protein glaze, and botanical herbal wrap inside our private suite.</p>
+                <div class="treatment-meta">
+                  <span class="treatment-duration">75 min</span>
+                  <span class="treatment-price">$295</span>
+                </div>
+                <button type="button" class="btn btn-secondary btn-sm js-book-trigger" data-treatment="Rose Quartz & Silk Cocoon Wrap">Book Body Therapy</button>
+              </div>
+            </div>
+
+            <div class="treatment-card reveal-up">
+              <div class="treatment-image-wrap">
+                <img src="assets/images/alpine-herbal.jpg" alt="Hands preparing dried alpine herbs in a mortar and pestle">
+              </div>
+              <div class="treatment-content">
+                <h3 class="treatment-name">Alpine Herbal Lymphatic Drainage</h3>
+                <p class="treatment-desc">Rhythmic gentle strokes and dry body brushing infused with juniper berry oil to eliminate fluid retention.</p>
+                <div class="treatment-meta">
+                  <span class="treatment-duration">75 min</span>
+                  <span class="treatment-price">$285</span>
+                </div>
+                <button type="button" class="btn btn-secondary btn-sm js-book-trigger" data-treatment="Alpine Herbal Lymphatic Drainage">Book Body Therapy</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TREATMENTS 4: SPECIALIZED TREATMENTS -->
+        <div style="margin-bottom: 4.5rem;" id="treatments-specialized">
+          <div style="border-bottom: 1px solid var(--border-medium); padding-bottom: 0.75rem; margin-bottom: 2rem;">
+            <h3 style="font-size: 1.6rem; color: var(--gold-dark);">III. Specialized Signature Protocols</h3>
+          </div>
+          <div class="treatment-subgroup-grid">
+            <div class="treatment-card reveal-up">
+              <div class="treatment-image-wrap">
+                <img src="assets/images/cryo-cellular.jpg" alt="Person receiving sub-zero cryotherapy skin firming face treatment with a clinical device">
+              </div>
+              <div class="treatment-content">
+                <h3 class="treatment-name">Cryo-Cellular Sculpt & Tighten</h3>
+                <p class="treatment-desc">Sub-zero localized cryotherapy stimulates vasoconstriction and instant collagen synthesis for firm contours.</p>
+                <div class="treatment-meta">
+                  <span class="treatment-duration">60 min</span>
+                  <span class="treatment-price">$320</span>
+                </div>
+                <button type="button" class="btn btn-secondary btn-sm js-book-trigger" data-treatment="Cryo-Cellular Sculpt & Tighten">Book Specialized</button>
+              </div>
+            </div>
+
+            <div class="treatment-card reveal-up">
+              <div class="treatment-image-wrap">
+                <img src="assets/images/japanese-head-spa.jpg" alt="Person receiving head massage and scalp treatment">
+              </div>
+              <div class="treatment-content">
+                <h3 class="treatment-name">Japanese Head Spa Trichology</h3>
+                <p class="treatment-desc">Micro-mist camellia oil infusion, ultrasonic scalp peeling, shiatsu acupressure, and blowout.</p>
+                <div class="treatment-meta">
+                  <span class="treatment-duration">60 min</span>
+                  <span class="treatment-price">$240</span>
+                </div>
+                <button type="button" class="btn btn-secondary btn-sm js-book-trigger" data-treatment="Japanese Head Spa Trichology">Book Specialized</button>
+              </div>
+            </div>
+
+            <div class="treatment-card reveal-up">
+              <div class="treatment-image-wrap">
+                <img src="assets/images/tibetan-sound-vagus-reset.jpg" alt="Person playing brass Tibetan singing bowls">
+              </div>
+              <div class="treatment-content">
+                <h3 class="treatment-name">Tibetan Sound Frequency & Vagus Reset</h3>
+                <p class="treatment-desc">Brass singing bowls placed on somatic energy centers combined with somatic breathwork.</p>
+                <div class="treatment-meta">
+                  <span class="treatment-duration">60 min</span>
+                  <span class="treatment-price">$210</span>
+                </div>
+                <button type="button" class="btn btn-secondary btn-sm js-book-trigger" data-treatment="Tibetan Sound Frequency & Vagus Reset">Book Specialized</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TREATMENTS 5: BOOKING CTA -->
+        <div class="home-final-cta-box reveal-fade" id="treatments-cta">
+          <span class="section-tag" style="color: var(--gold-light);">Personalized Care</span>
+          <h2>Reserve Your <em>Treatment Session</em></h2>
+          <p>Consult with our master aestheticians to curate a custom regimen suited to your skin and lifestyle.</p>
+          <button type="button" class="btn btn-gold btn-lg js-book-trigger">
+            Book Treatment Now
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         SPA MENU SECTION (EXACTLY 5 SUBSECTIONS)
+         ======================================================================== -->
+    <section class="section-padding bg-secondary" id="spa-menu">
+      <div class="container">
+        <!-- SPA MENU 1: INTRODUCTION -->
+        <div class="section-header reveal-fade" id="spa-menu-intro">
+          <span class="section-tag">Carte Des Soins</span>
+          <h2 class="section-title">The Digital <em>Spa Menu</em></h2>
+          <p class="section-description">
+            Explore our comprehensive tariff of massages, body rituals, and hydrotherapy experiences with selectable duration options.
+          </p>
+        </div>
+
+        <!-- Interactive Category Switcher -->
+        <div class="tabs-nav reveal-fade">
+          <button type="button" class="tab-btn menu-tab-btn active" data-category="massage">Massage Rituals</button>
+          <button type="button" class="tab-btn menu-tab-btn" data-category="body">Body & Hydrotherapy</button>
+          <button type="button" class="tab-btn menu-tab-btn" data-category="relaxation">Relaxation Suites</button>
+        </div>
+
+        <!-- SPA MENU 2: MASSAGE RITUALS -->
+        <div class="spa-menu-panel" id="menu-massage">
+          <div class="spa-menu-category-block reveal-fade">
+            <div class="spa-menu-category-header">
+              <h3>Haute Therapeutic Massages</h3>
+              <span style="font-size: 0.82rem; color: var(--gold-dark); text-transform: uppercase; font-weight: 600; letter-spacing: 0.1em;">Custom Botanical Oils</span>
+            </div>
+
+            <div class="menu-item-row">
+              <div class="menu-item-header">
+                <h4 class="menu-item-title">Élyséen Signature Aromatique</h4>
+                <button type="button" class="btn btn-secondary btn-sm js-book-trigger" data-treatment="Élyséen Signature Aromatique">Reserve</button>
+              </div>
+              <p class="menu-item-desc">Custom-blended botanical essences matched to your circadian rhythm and somatic tension map.</p>
+              <div class="menu-item-options">
+                <span class="duration-pill">60 min — <strong>$220</strong></span>
+                <span class="duration-pill">90 min — <strong>$310</strong></span>
+                <span class="duration-pill">120 min — <strong>$395</strong></span>
+              </div>
+            </div>
+
+            <div class="menu-item-row">
+              <div class="menu-item-header">
+                <h4 class="menu-item-title">Deep Fascial & Neuromuscular Decompression</h4>
+                <button type="button" class="btn btn-secondary btn-sm js-book-trigger" data-treatment="Deep Fascial Decompression">Reserve</button>
+              </div>
+              <p class="menu-item-desc">Precision targeted pressure, myofascial stretching, and arnica-infused thermal balms.</p>
+              <div class="menu-item-options">
+                <span class="duration-pill">60 min — <strong>$240</strong></span>
+                <span class="duration-pill">90 min — <strong>$335</strong></span>
+                <span class="duration-pill">120 min — <strong>$420</strong></span>
+              </div>
+            </div>
+
+            <div class="menu-item-row">
+              <div class="menu-item-header">
+                <h4 class="menu-item-title">Volcanic Basalt & Amber Stone Warmth</h4>
+                <button type="button" class="btn btn-secondary btn-sm js-book-trigger" data-treatment="Volcanic Basalt Massage">Reserve</button>
+              </div>
+              <p class="menu-item-desc">Heated basalt stones with organic amber resin for chronic shoulder and lumbar relief.</p>
+              <div class="menu-item-options">
+                <span class="duration-pill">90 min — <strong>$340</strong></span>
+                <span class="duration-pill">120 min — <strong>$430</strong></span>
+              </div>
+            </div>
+
+            <div class="menu-item-row">
+              <div class="menu-item-header">
+                <h4 class="menu-item-title">Couples Synchronized Serenity</h4>
+                <button type="button" class="btn btn-secondary btn-sm js-book-trigger" data-treatment="Couples Synchronized Serenity">Reserve</button>
+              </div>
+              <p class="menu-item-desc">Side-by-side bespoke restorative journeys in our candlelit private couple's suite with champagne.</p>
+              <div class="menu-item-options">
+                <span class="duration-pill">90 min — <strong>$640</strong></span>
+                <span class="duration-pill">120 min — <strong>$790</strong></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SPA MENU 3: BODY RITUALS -->
+        <div class="spa-menu-panel" id="menu-body" style="display: none;">
+          <div class="spa-menu-category-block">
+            <div class="spa-menu-category-header">
+              <h3>Body Alchemy & Hydro-Ceremonies</h3>
+              <span style="font-size: 0.82rem; color: var(--gold-dark); text-transform: uppercase; font-weight: 600; letter-spacing: 0.1em;">Thermal Minerals</span>
+            </div>
+
+            <div class="menu-item-row">
+              <div class="menu-item-header">
+                <h4 class="menu-item-title">Himalayan Pink Salt & Wild Neroli Buff</h4>
+                <button type="button" class="btn btn-secondary btn-sm js-book-trigger" data-treatment="Himalayan Salt & Neroli Buff">Reserve</button>
+              </div>
+              <p class="menu-item-desc">Bio-active crystal exfoliation followed by warm neroli hydration and mist.</p>
+              <div class="menu-item-options">
+                <span class="duration-pill">60 min — <strong>$210</strong></span>
+                <span class="duration-pill">90 min — <strong>$290</strong></span>
+              </div>
+            </div>
+
+            <div class="menu-item-row">
+              <div class="menu-item-header">
+                <h4 class="menu-item-title">Marine Algae & Thermal Clay Detox Cocoon</h4>
+                <button type="button" class="btn btn-secondary btn-sm js-book-trigger" data-treatment="Marine Algae Detox Cocoon">Reserve</button>
+              </div>
+              <p class="menu-item-desc">Warm oceanic wrap stimulated with infrared sauna blanket and lymphatic body brushing.</p>
+              <div class="menu-item-options">
+                <span class="duration-pill">75 min — <strong>$275</strong></span>
+                <span class="duration-pill">105 min — <strong>$355</strong></span>
+              </div>
+            </div>
+
+            <div class="menu-item-row">
+              <div class="menu-item-header">
+                <h4 class="menu-item-title">Hydrolat Rose Stone Bathing Ceremony</h4>
+                <button type="button" class="btn btn-secondary btn-sm js-book-trigger" data-treatment="Hydrolat Rose Bathing Ceremony">Reserve</button>
+              </div>
+              <p class="menu-item-desc">Private raw stone ofuro tub with damask rose petals, colloidal oats, and lavender milk.</p>
+              <div class="menu-item-options">
+                <span class="duration-pill">45 min — <strong>$165</strong></span>
+                <span class="duration-pill">60 min — <strong>$210</strong></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SPA MENU 4: RELAXATION EXPERIENCES -->
+        <div class="spa-menu-panel" id="menu-relaxation" style="display: none;">
+          <div class="spa-menu-category-block">
+            <div class="spa-menu-category-header">
+              <h3>Private Hydro-Suites & Sound Healing</h3>
+              <span style="font-size: 0.82rem; color: var(--gold-dark); text-transform: uppercase; font-weight: 600; letter-spacing: 0.1em;">Sanctuary Immersion</span>
+            </div>
+
+            <div class="menu-item-row">
+              <div class="menu-item-header">
+                <h4 class="menu-item-title">Sensory Hydro-Suite Private Immersion</h4>
+                <button type="button" class="btn btn-secondary btn-sm js-book-trigger" data-treatment="Sensory Hydro-Suite Private Immersion">Reserve</button>
+              </div>
+              <p class="menu-item-desc">Exclusive private sanctuary access featuring Finnish sauna, cold plunge, and thermal mineral pool.</p>
+              <div class="menu-item-options">
+                <span class="duration-pill">90 min — <strong>$280</strong></span>
+                <span class="duration-pill">120 min — <strong>$360</strong></span>
+              </div>
+            </div>
+
+            <div class="menu-item-row">
+              <div class="menu-item-header">
+                <h4 class="menu-item-title">Tibetan Singing Bowl Harmonic Therapy</h4>
+                <button type="button" class="btn btn-secondary btn-sm js-book-trigger" data-treatment="Tibetan Sound Therapy">Reserve</button>
+              </div>
+              <p class="menu-item-desc">Acoustic resonance applied directly on energy centers for deep theta meditation.</p>
+              <div class="menu-item-options">
+                <span class="duration-pill">60 min — <strong>$195</strong></span>
+                <span class="duration-pill">90 min — <strong>$275</strong></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SPA MENU 5: FULL SPA MENU CTA -->
+        <div class="home-final-cta-box reveal-fade" id="spa-menu-cta">
+          <span class="section-tag" style="color: var(--gold-light);">Bespoke Arrangements</span>
+          <h2>Customize Your <em>Spa Day Journey</em></h2>
+          <p>Combine multiple rituals into a half-day or full-day restorative retreat with private suite catering.</p>
+          <button type="button" class="btn btn-gold btn-lg js-book-trigger">
+            Book Custom Spa Package
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         BEAUTY SECTION (EXACTLY 5 SUBSECTIONS)
+         ======================================================================== -->
+    <section class="section-padding bg-primary" id="beauty">
+      <div class="container">
+        <!-- BEAUTY 1: BEAUTY INTRODUCTION -->
+        <div class="section-header reveal-fade" id="beauty-intro">
+          <span class="section-tag">L'Atelier de Beauté</span>
+          <h2 class="section-title">The Art of <em>High-Definition Glow</em></h2>
+          <p class="section-description">
+            Combining dermatological expertise with luxury styling, our beauty atelier curates effortless, enduring elegance for face, hair, and nails.
+          </p>
+        </div>
+
+        <div class="beauty-services-grid" style="margin-bottom: 5rem;">
+          <!-- BEAUTY 2: FACIAL & SKINCARE -->
+          <div class="treatment-card reveal-up" id="beauty-skincare">
+            <div class="treatment-image-wrap">
+              <img src="assets/images/clinical-botanical-facial.jpg" alt="Woman lying down with white botanical facial mask applied on her face">
+              <span class="card-badge">Skincare Atelier</span>
+            </div>
+            <div class="treatment-content">
+              <span class="treatment-category">Skin Longevity</span>
+              <h3 class="treatment-name">Clinical Botanical Facials</h3>
+              <p class="treatment-desc">Cellular oxygenation, LED phototherapy, cryo-sculpting, and personalized active peptide infusions.</p>
+              <div class="treatment-meta">
+                <span class="treatment-duration">From 60 min</span>
+                <span class="treatment-price">From $260</span>
+              </div>
+              <button type="button" class="btn btn-secondary btn-sm js-book-trigger" data-treatment="Clinical Botanical Facial">Book Skincare</button>
+            </div>
+          </div>
+
+          <!-- BEAUTY 3: HAIR & SCALP -->
+          <div class="treatment-card reveal-up" id="beauty-hair">
+            <div class="treatment-image-wrap">
+              <img src="assets/images/japanese-head-spa-blowout.jpg" alt="Scalp trichology analysis on a screen during head spa treatment">
+              <span class="card-badge">Trichology Suite</span>
+            </div>
+            <div class="treatment-content">
+              <span class="treatment-category">Scalp Health</span>
+              <h3 class="treatment-name">Japanese Head Spa & Blowout</h3>
+              <p class="treatment-desc">Ultrasonic scalp detox, camellia oil nourishment, shiatsu pressure points, and editorial blowout.</p>
+              <div class="treatment-meta">
+                <span class="treatment-duration">60–90 min</span>
+                <span class="treatment-price">From $240</span>
+              </div>
+              <button type="button" class="btn btn-secondary btn-sm js-book-trigger" data-treatment="Japanese Head Spa & Blowout">Book Head Spa</button>
+            </div>
+          </div>
+
+          <!-- BEAUTY 4: NAILS / BEAUTY RITUALS -->
+          <div class="treatment-card reveal-up" id="beauty-nails">
+            <div class="treatment-image-wrap">
+              <img src="assets/images/nail-couture.jpg" alt="Haute Manicure & Nail Couture">
+              <span class="card-badge">Nail Couture</span>
+            </div>
+            <div class="treatment-content">
+              <span class="treatment-category">Hand & Foot Care</span>
+              <h3 class="treatment-name">Japanese Organic Gel Manicure</h3>
+              <p class="treatment-desc">Non-toxic Japanese gels, cuticle restoration with warm jojoba elixirs, and rose petal hand soak.</p>
+              <div class="treatment-meta">
+                <span class="treatment-duration">60 min</span>
+                <span class="treatment-price">$145</span>
+              </div>
+              <button type="button" class="btn btn-secondary btn-sm js-book-trigger" data-treatment="Japanese Organic Gel Manicure">Book Nail Care</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- BEAUTY 5: BEAUTY APPOINTMENT CTA -->
+        <div class="home-final-cta-box reveal-fade" id="beauty-cta">
+          <span class="section-tag" style="color: var(--gold-light);">Elevated Styling</span>
+          <h2>Reserve Your <em>Beauty Atelier Session</em></h2>
+          <p>From pre-event red carpet radiance to regular maintenance, our aestheticians ensure absolute perfection.</p>
+          <button type="button" class="btn btn-gold btn-lg js-book-trigger">
+            Book Beauty Appointment
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         WELLNESS SECTION (EXACTLY 5 SUBSECTIONS)
+         ======================================================================== -->
+    <section class="section-padding bg-secondary" id="wellness">
+      <div class="container">
+        <!-- WELLNESS 1: WELLNESS INTRODUCTION -->
+        <div class="section-header reveal-fade" id="wellness-intro">
+          <span class="section-tag">Sanctuaire Holistique</span>
+          <h2 class="section-title">Restore Your <em>Mind-Body Equilibrium</em></h2>
+          <p class="section-description">
+            Step into a slower, deeply grounding sanctuary where somatic decompression, hydro-mineral therapies, and vibrational sound harmonize inner peace.
+          </p>
+        </div>
+
+        <div class="wellness-pillars-grid" style="margin-bottom: 5rem;">
+          <!-- WELLNESS 2: MASSAGE & RELAXATION -->
+          <div class="treatment-card reveal-up" id="wellness-massage">
+            <div class="treatment-image-wrap">
+              <img src="assets/images/vagus-nerve-release.jpg" alt="Woman using massage balls on the upper back and neck to release tension">
+              <span class="card-badge">Somatic Release</span>
+            </div>
+            <div class="treatment-content">
+              <span class="treatment-category">Nervous Regulation</span>
+              <h3 class="treatment-name">Vagus Nerve & Fascial Release</h3>
+              <p class="treatment-desc">Targeted cranial and diaphragm touch techniques designed to shift the body out of fight-or-flight into deep recovery.</p>
+              <div class="treatment-meta">
+                <span class="treatment-duration">90 min</span>
+                <span class="treatment-price">$330</span>
+              </div>
+              <button type="button" class="btn btn-secondary btn-sm js-book-trigger" data-treatment="Vagus Nerve Release">Reserve Wellness</button>
+            </div>
+          </div>
+
+          <!-- WELLNESS 3: BODY WELLNESS -->
+          <div class="treatment-card reveal-up" id="wellness-body">
+            <div class="treatment-image-wrap">
+              <img src="assets/images/hydrothermal-circuit.jpg" alt="Woman relaxing in a luxurious indoor hydrothermal plunge pool">
+              <span class="card-badge">Hydrotherapy</span>
+            </div>
+            <div class="treatment-content">
+              <span class="treatment-category">Thermal Minerals</span>
+              <h3 class="treatment-name">Private Hydrothermal Circuit</h3>
+              <p class="treatment-desc">Travertine plunge pools, cedar infrared sauna, and magnesium mineral soaks to stimulate systemic circulation.</p>
+              <div class="treatment-meta">
+                <span class="treatment-duration">75 min</span>
+                <span class="treatment-price">$260</span>
+              </div>
+              <button type="button" class="btn btn-secondary btn-sm js-book-trigger" data-treatment="Private Hydrothermal Circuit">Reserve Wellness</button>
+            </div>
+          </div>
+
+          <!-- WELLNESS 4: MIND & BALANCE -->
+          <div class="treatment-card reveal-up" id="wellness-mind">
+            <div class="treatment-image-wrap">
+              <img src="assets/images/tibetan-soundwave-meditation.jpg" alt="Person receiving sound healing treatment with a singing bowl placed near them and a crystal on their forehead">
+              <span class="card-badge">Vibrational Acoustics</span>
+            </div>
+            <div class="treatment-content">
+              <span class="treatment-category">Mind & Frequency</span>
+              <h3 class="treatment-name">Tibetan Soundwave Meditation</h3>
+              <p class="treatment-desc">Seven-metal planetary singing bowls and binaural acoustics to release energetic stagnation and mental fog.</p>
+              <div class="treatment-meta">
+                <span class="treatment-duration">60 min</span>
+                <span class="treatment-price">$195</span>
+              </div>
+              <button type="button" class="btn btn-secondary btn-sm js-book-trigger" data-treatment="Tibetan Soundwave Meditation">Reserve Wellness</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- WELLNESS 5: WELLNESS CTA -->
+        <div class="home-final-cta-box reveal-fade" id="wellness-cta">
+          <span class="section-tag" style="color: var(--gold-light);">Inner Sanctuary</span>
+          <h2>Begin Your <em>Wellness Immersion</em></h2>
+          <p>Escape into total restorative stillness. Book your holistic session today.</p>
+          <button type="button" class="btn btn-gold btn-lg js-book-trigger">
+            Book Wellness Session
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         MEMBERSHIP SECTION (EXACTLY 5 SUBSECTIONS)
+         ======================================================================== -->
+    <section class="section-padding bg-primary" id="membership">
+      <div class="container">
+        <!-- MEMBERSHIP 1: MEMBERSHIP HERO -->
+        <div class="section-header reveal-fade" id="membership-hero">
+          <span class="section-tag">Le Cercle Privé</span>
+          <h2 class="section-title">The Privileged <em>Sanctuary Circle</em></h2>
+          <p class="section-description">
+            Membership at Élyséen is an invitation to integrate regular, unhurried self-restoration into your monthly rhythm, with private privileges and concierge access.
+          </p>
+        </div>
+
+        <!-- MEMBERSHIP 2: MEMBERSHIP PLANS (3 TIERS) -->
+        <div class="membership-plans-grid" style="margin-bottom: 5rem;" id="membership-plans">
+          <!-- Tier 1: Sérénité -->
+          <div class="membership-card reveal-up">
+            <h3 class="tier-name">SÉRÉNITÉ</h3>
+            <p class="tier-desc">A foundational monthly wellness cadence for discerning individuals.</p>
+            <div class="tier-pricing">
+              <span class="tier-price-amount">$290</span>
+              <span class="tier-period">/ month</span>
+            </div>
+            <div class="tier-features">
+              <div class="tier-feature-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                <span>1 Monthly 75-Min Signature Ritual of choice</span>
+              </div>
+              <div class="tier-feature-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                <span>15% Privileged Savings on all additional services</span>
+              </div>
+              <div class="tier-feature-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                <span>Complimentary Herbal Elixir Bar access</span>
+              </div>
+              <div class="tier-feature-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                <span>10% Savings on Élyséen Boutique Apothecary</span>
+              </div>
+              <div class="tier-feature-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                <span>Standard 48-Hour Priority Booking Window</span>
+              </div>
+            </div>
+            <button type="button" class="btn btn-secondary js-book-trigger" data-treatment="Membership Inquiry: Sérénité">
+              Select Sérénité
+            </button>
+          </div>
+
+          <!-- Tier 2: Signature Privé (Popular) -->
+          <div class="membership-card popular reveal-up">
+            <span class="popular-badge">Most Requested</span>
+            <h3 class="tier-name">SIGNATURE PRIVÉ</h3>
+            <p class="tier-desc">Our flagship tier offering elevated wellness, hydrotherapy, and custom care.</p>
+            <div class="tier-pricing">
+              <span class="tier-price-amount">$480</span>
+              <span class="tier-period">/ month</span>
+            </div>
+            <div class="tier-features">
+              <div class="tier-feature-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                <span>2 Monthly 90-Min Bespoke Rituals or Facials</span>
+              </div>
+              <div class="tier-feature-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                <span>Unlimited access to Thermal Suites & Pool</span>
+              </div>
+              <div class="tier-feature-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                <span>20% Privileged Savings across all treatments</span>
+              </div>
+              <div class="tier-feature-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                <span>1 Complimentary Seasonal Guest Sanctuary Pass</span>
+              </div>
+              <div class="tier-feature-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                <span>Quarterly Custom Skincare Formulation Gift</span>
+              </div>
+            </div>
+            <button type="button" class="btn btn-primary js-book-trigger" data-treatment="Membership Inquiry: Signature Privé">
+              Select Signature Privé
+            </button>
+          </div>
+
+          <!-- Tier 3: L'Étoile Sanctuary -->
+          <div class="membership-card reveal-up">
+            <h3 class="tier-name">L'ÉTOILE SANCTUARY</h3>
+            <p class="tier-desc">The pinnacle of private luxury wellness and unrestricted access.</p>
+            <div class="tier-pricing">
+              <span class="tier-price-amount">$850</span>
+              <span class="tier-period">/ month</span>
+            </div>
+            <div class="tier-features">
+              <div class="tier-feature-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                <span>4 Monthly 90-Min Treatments or Haute Facials</span>
+              </div>
+              <div class="tier-feature-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                <span>Private Hydrotherapy Suite Unlimited Access</span>
+              </div>
+              <div class="tier-feature-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                <span>Dedicated Personal Concierge & Master Specialist</span>
+              </div>
+              <div class="tier-feature-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                <span>25% Privileged Savings & VIP Event Invitations</span>
+              </div>
+              <div class="tier-feature-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                <span>Bespoke Luxury Robe & Travel Set</span>
+              </div>
+            </div>
+            <button type="button" class="btn btn-secondary js-book-trigger" data-treatment="Membership Inquiry: L'Étoile Sanctuary">
+              Inquire for L'Étoile
+            </button>
+          </div>
+        </div>
+
+        <!-- MEMBERSHIP 3: MEMBER BENEFITS -->
+        <div style="margin-bottom: 5rem;" id="membership-benefits">
+          <div class="section-header reveal-fade">
+            <span class="section-tag">Member Privileges</span>
+            <h2 class="section-title">Designed for Unrivaled <em>Ease</em></h2>
+          </div>
+          <div class="member-benefits-grid">
+            <div class="benefit-card reveal-up">
+              <h4>Priority Access</h4>
+              <p style="font-size: 0.88rem; color: var(--text-secondary);">Guaranteed reservations with as little as 24-hour advance concierge notice.</p>
+            </div>
+            <div class="benefit-card reveal-up">
+              <h4>Guest Entitlements</h4>
+              <p style="font-size: 0.88rem; color: var(--text-secondary);">Invite partners or colleagues with your privileged member rate.</p>
+            </div>
+            <div class="benefit-card reveal-up">
+              <h4>Private Suite Lounges</h4>
+              <p style="font-size: 0.88rem; color: var(--text-secondary);">Complimentary tea ceremonies, infused elixirs, and thermal circuits before appointments.</p>
+            </div>
+            <div class="benefit-card reveal-up">
+              <h4>Apothecary Gifting</h4>
+              <p style="font-size: 0.88rem; color: var(--text-secondary);">Seasonal custom botanical serum formulations delivered directly to your suite.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- MEMBERSHIP 4: EXCLUSIVE EXPERIENCE -->
+        <div class="about-intro-grid" style="margin-bottom: 5rem;" id="membership-exclusive">
+          <div class="reveal-fade" style="border-radius: var(--radius-sm); overflow: hidden; box-shadow: var(--shadow-md); border: 1px solid var(--border-subtle);">
+            <img src="assets/images/sanctuary-lifestyle.jpg" alt="Luxurious modern spa bathroom with travertine walls, bamboo screen and bubble pendant chandelier">
+          </div>
+          <div class="reveal-fade">
+            <span class="section-tag">Sanctuary Lifestyle</span>
+            <h2 class="section-title">Your Private <em>Refuge</em></h2>
+            <p style="margin-bottom: 1.25rem;">
+              As a Privé Member, Élyséen becomes an extension of your home—a quiet sanctuary where you can unwind before a busy week or reset after international travel.
+            </p>
+            <p>
+              Enjoy private locker storage, personalized robe monogramming, and access to private member wellness masterclasses hosted by world-renowned skin and somatic specialists.
+            </p>
+          </div>
+        </div>
+
+        <!-- MEMBERSHIP 5: JOIN CTA -->
+        <div class="home-final-cta-box reveal-fade" id="membership-cta">
+          <span class="section-tag" style="color: var(--gold-light);">Privé Application</span>
+          <h2>Join the <em>Sanctuary Circle</em></h2>
+          <p>Schedule a private tour of our suites or apply for membership with our concierge director.</p>
+          <button type="button" class="btn btn-gold btn-lg js-book-trigger" data-treatment="Sanctuary Membership Consultation">
+            Apply for Membership
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         CONTACT SECTION (EXACTLY 5 SUBSECTIONS)
+         ======================================================================== -->
+    <section class="section-padding bg-secondary" id="contact">
+      <div class="container">
+        <!-- CONTACT 1: CONTACT INTRODUCTION -->
+        <div class="section-header reveal-fade" id="contact-intro">
+          <span class="section-tag">Sanctuary Concierge</span>
+          <h2 class="section-title">Connect with <em>Our Team</em></h2>
+          <p class="section-description">
+            We invite you to reach out for appointments, bespoke event inquiries, or private membership consultations.
+          </p>
+        </div>
+
+        <div class="contact-layout-grid" style="margin-bottom: 4rem;">
+          <!-- CONTACT 2: CONTACT INFORMATION -->
+          <div class="contact-info-cards reveal-fade" id="contact-info">
+            <div class="contact-info-card">
+              <div class="contact-info-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <h4 style="font-size: 1.1rem; margin-bottom: 0.2rem;">Direct Concierge Line</h4>
+                <p style="font-size: 0.9rem; color: var(--text-primary); font-weight: 500;">+1 (800) 482-3597</p>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">Mon–Sun: 8:00 AM – 9:00 PM</span>
+              </div>
+            </div>
+
+            <div class="contact-info-card">
+              <div class="contact-info-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <h4 style="font-size: 1.1rem; margin-bottom: 0.2rem;">Sanctuary Inquiries</h4>
+                <p style="font-size: 0.9rem; color: var(--text-primary); font-weight: 500;">concierge@elyseen-sanctuary.com</p>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">Responses within 2 business hours</span>
+              </div>
+            </div>
+
+            <div class="contact-info-card">
+              <div class="contact-info-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <h4 style="font-size: 1.1rem; margin-bottom: 0.2rem;">Atelier Locations</h4>
+                <p style="font-size: 0.9rem; color: var(--text-primary); font-weight: 500;">742 Rue de la Sérénité, Paris 8e</p>
+                <p style="font-size: 0.9rem; color: var(--text-primary); font-weight: 500;">450 Madison Avenue, New York, NY</p>
+              </div>
+            </div>
+
+            <div class="contact-info-card">
+              <div class="contact-info-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div>
+                <h4 style="font-size: 1.1rem; margin-bottom: 0.2rem;">Hours of Serenity</h4>
+                <p style="font-size: 0.88rem; color: var(--text-secondary);">Monday – Friday: 8:00 AM – 9:00 PM</p>
+                <p style="font-size: 0.88rem; color: var(--text-secondary);">Saturday – Sunday: 9:00 AM – 8:00 PM</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- CONTACT 3: CONTACT FORM -->
+          <div class="contact-form-container reveal-fade" id="contact-form">
+            <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem;">Send a Sanctuary Inquiry</h3>
+            <p style="font-size: 0.88rem; margin-bottom: 1.75rem;">Our concierge team will respond promptly to tailor your visit.</p>
+
+            <form id="sanctuaryInquiryForm">
+              <div class="form-grid">
+                <div class="form-group">
+                  <label class="form-label" for="contactName">Full Name *</label>
+                  <input type="text" id="contactName" class="form-input" placeholder="e.g. Eleanor Vance" required>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="contactEmail">Email Address *</label>
+                  <input type="email" id="contactEmail" class="form-input" placeholder="e.g. eleanor@vance.com" required>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="contactPhone">Phone Number</label>
+                  <input type="tel" id="contactPhone" class="form-input" placeholder="+1 (555) 000-0000">
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="contactTreatment">Interested Ritual</label>
+                  <select id="contactTreatment" class="form-select">
+                    <option value="General Inquiry">General Sanctuary Inquiry</option>
+                    <option value="24K Cellular Gold Facial">24K Cellular Gold Facial</option>
+                    <option value="Volcanic Basalt Massage">Volcanic Basalt Massage</option>
+                    <option value="Hydro-Suite Package">Private Hydro-Suite Package</option>
+                    <option value="Membership Consultation">Sanctuary Membership Inquiry</option>
+                  </select>
+                </div>
+
+                <div class="form-group full-width">
+                  <label class="form-label" for="contactMessage">Your Message *</label>
+                  <textarea id="contactMessage" class="form-textarea" placeholder="How may our concierge assist your visit?" required></textarea>
+                </div>
+
+                <div class="form-group full-width">
+                  <button type="submit" class="btn btn-primary" style="width: 100%;">
+                    Submit Sanctuary Inquiry
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- CONTACT 4: LOCATION / MAP -->
+        <div style="margin-bottom: 5rem;" id="contact-map">
+          <div class="map-showcase-card reveal-fade">
+            <div class="map-showcase-bg">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.142047744348!2d2.3013898156635955!3d48.87166677928929!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66fc3fa98f391%3A0x1c0b14c3e16b9b0!2s8th%20Arrondissement%20of%20Paris%2C%20Paris%2C%20France!5e0!3m2!1sen!2sfr!4v1680000000000!5m2!1sen!2sfr" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+        </div>
+
+        <!-- CONTACT 5: FINAL BOOKING CTA -->
+        <div class="home-final-cta-box reveal-fade" id="contact-cta">
+          <span class="section-tag" style="color: var(--gold-light);">Immediate Reservation</span>
+          <h2>Ready for Your <em>Sanctuary Ritual</em>?</h2>
+          <p>Book online seamlessly or call our concierge desk anytime.</p>
+          <button type="button" class="btn btn-gold btn-lg js-book-trigger">
+            Book Appointment
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================================================
+       INTERACTIVE BOOKING MODAL (POPUP SYSTEM)
+       ========================================================================== -->
+  <div class="modal-backdrop" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-container">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <h3 id="modalTitle">Reserve Your Sanctuary Ritual</h3>
+          <p>Bespoke care tailored to your schedule</p>
+        </div>
+        <button type="button" class="modal-close-btn" id="closeBookingModalBtn" aria-label="Close booking modal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <!-- Progress Steps -->
+        <div class="booking-steps">
+          <div class="step-item active" id="stepIndicator1">
+            <span class="step-number">1</span>
+            <span class="step-label">Ritual</span>
+          </div>
+          <div class="step-item" id="stepIndicator2">
+            <span class="step-number">2</span>
+            <span class="step-label">Time</span>
+          </div>
+          <div class="step-item" id="stepIndicator3">
+            <span class="step-number">3</span>
+            <span class="step-label">Guest</span>
+          </div>
+        </div>
+
+        <form id="appointmentBookingForm" novalidate>
+          <!-- STEP 1: RITUAL CHOICE -->
+          <div class="booking-step-content" id="bookingStep1">
+            <div class="form-grid">
+              <div class="form-group full-width">
+                <label class="form-label" for="bookingTreatmentSelect">Select Desired Ritual *</label>
+                <select id="bookingTreatmentSelect" class="form-select">
+                  <optgroup label="Signature Facial Rituals">
+                    <option value="24K Cellular Gold Radiance Facial">24K Cellular Gold Radiance Facial (90 min — $380)</option>
+                    <option value="Hyperbaric Oxygen & Marine Collagen">Hyperbaric Oxygen & Marine Collagen (75 min — $310)</option>
+                    <option value="Bio-Botanical Enzyme Radiance Peel">Bio-Botanical Enzyme Radiance Peel (60 min — $260)</option>
+                  </optgroup>
+                  <optgroup label="Therapeutic Body Rituals">
+                    <option value="Volcanic Basalt & Warm Amber Ritual">Volcanic Basalt & Warm Amber Ritual (90 min — $340)</option>
+                    <option value="Rose Quartz & Silk Cocoon Body Polish">Rose Quartz & Silk Cocoon Body Polish (75 min — $295)</option>
+                    <option value="Élyséen Signature Aromatique Massage">Élyséen Signature Aromatique Massage (90 min — $310)</option>
+                    <option value="Couples Synchronized Serenity">Couples Synchronized Serenity (90 min — $640)</option>
+                  </optgroup>
+                  <optgroup label="Beauty & Specialized">
+                    <option value="Japanese Trichology & Scalp Elixir">Japanese Trichology & Scalp Elixir (60 min — $240)</option>
+                    <option value="Japanese Organic Gel Manicure">Japanese Organic Gel Manicure (60 min — $145)</option>
+                    <option value="Sensory Hydro-Suite Private Immersion">Sensory Hydro-Suite Private Immersion (90 min — $280)</option>
+                  </optgroup>
+                </select>
+              </div>
+
+              <div class="form-group full-width">
+                <label class="form-label" for="bookingSpecialistSelect">Preferred Master Specialist</label>
+                <select id="bookingSpecialistSelect" class="form-select">
+                  <option value="First Available Master Specialist">First Available Master Specialist (Recommended)</option>
+                  <option value="Dr. Geneviève Laurent (Lead Skincare Physician)">Dr. Geneviève Laurent (Lead Skincare Physician)</option>
+                  <option value="Kenzo Takahashi (Master Somatic Practitioner)">Kenzo Takahashi (Master Somatic Practitioner)</option>
+                  <option value="Hélène de Montmirail (Aroma-Alchemist)">Hélène de Montmirail (Aroma-Alchemist)</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- STEP 2: DATE & TIME -->
+          <div class="booking-step-content" id="bookingStep2" style="display: none;">
+            <div class="form-grid">
+              <div class="form-group full-width">
+                <label class="form-label" for="bookingDateInput">Preferred Date *</label>
+                <input type="date" id="bookingDateInput" class="form-input" required>
+              </div>
+
+              <div class="form-group full-width">
+                <label class="form-label">Available Time Slots *</label>
+                <div class="time-slots-grid">
+                  <div class="time-slot-chip" data-time="09:00 AM">09:00 AM</div>
+                  <div class="time-slot-chip selected" data-time="11:00 AM">11:00 AM</div>
+                  <div class="time-slot-chip" data-time="01:30 PM">01:30 PM</div>
+                  <div class="time-slot-chip" data-time="03:30 PM">03:30 PM</div>
+                  <div class="time-slot-chip" data-time="05:30 PM">05:30 PM</div>
+                  <div class="time-slot-chip" data-time="07:00 PM">07:00 PM</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- STEP 3: GUEST INFORMATION & SUMMARY -->
+          <div class="booking-step-content" id="bookingStep3" style="display: none;">
+            <div class="booking-summary-box">
+              <div class="summary-row">
+                <span style="color: var(--text-muted);">Selected Ritual:</span>
+                <strong id="summaryTreatment">24K Cellular Gold Radiance Facial</strong>
+              </div>
+              <div class="summary-row">
+                <span style="color: var(--text-muted);">Practitioner:</span>
+                <strong id="summarySpecialist">First Available Master Specialist</strong>
+              </div>
+              <div class="summary-row">
+                <span style="color: var(--text-muted);">Schedule:</span>
+                <strong id="summaryDateTime">Tomorrow at 11:00 AM</strong>
+              </div>
+            </div>
+
+            <div class="form-grid">
+              <div class="form-group">
+                <label class="form-label" for="bookingGuestName">Full Name *</label>
+                <input type="text" id="bookingGuestName" class="form-input" placeholder="Eleanor Vance" required>
+                <span class="form-error-msg">Please enter your name</span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="bookingGuestEmail">Email Address *</label>
+                <input type="email" id="bookingGuestEmail" class="form-input" placeholder="eleanor@example.com" required>
+                <span class="form-error-msg">Please enter a valid email</span>
+              </div>
+
+              <div class="form-group full-width">
+                <label class="form-label" for="bookingGuestPhone">Contact Phone Number *</label>
+                <input type="tel" id="bookingGuestPhone" class="form-input" placeholder="+1 (555) 234-5678" required>
+                <span class="form-error-msg">Please enter a phone number</span>
+              </div>
+
+              <div class="form-group full-width">
+                <label class="form-label" for="bookingGuestNotes">Sensory or Dietary Preferences (Optional)</label>
+                <textarea id="bookingGuestNotes" class="form-textarea" placeholder="E.g. Room temperature preferences, allergies, or pressure requests"></textarea>
+              </div>
+            </div>
+          </div>
+
+          <!-- Modal Navigation Buttons -->
+          <div class="modal-footer-nav" style="display: flex; justify-content: space-between; align-items: center; margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--border-subtle);">
+            <button type="button" class="btn btn-secondary" id="bookingPrevBtn" style="display: none;">
+              Back
+            </button>
+            <div style="flex-grow: 1;"></div>
+            <button type="button" class="btn btn-primary" id="bookingNextBtn">
+              Continue
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <!-- Brand Column -->
+        <div class="footer-brand-col">
+          <a href="#home" class="brand-logo" aria-label="Élyséen Sanctuary Home">
+            <div class="brand-monogram" style="border-color: var(--gold-primary); color: var(--gold-light);">É</div>
+            <div class="brand-text-group">
+              <span class="brand-title" style="color: #FFFFFF;">ÉLYSÉEN</span>
+              <span class="brand-subtitle" style="color: var(--gold-light);">SANCTUARY</span>
+            </div>
+          </a>
+          <p class="footer-brand-desc">
+            A world-class sanctuary of refined stillness, high-definition botanical beauty, and restorative hydro-mineral rituals.
+          </p>
+          <div style="font-size: 0.82rem; color: var(--gold-light);">
+            Concierge: +1 (800) 482-3597<br>
+            concierge@elyseen-sanctuary.com
+          </div>
+          <div class="footer-social-links">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Facebook">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+            </a>
+            <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="X (formerly Twitter)">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l11.733 16h4.267l-11.733 -16z M4 20l6.768 -6.768 M20 4l-6.768 6.768"></path></svg>
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Instagram">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="YouTube">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Navigation Links -->
+        <div>
+          <h4 class="footer-heading">Sanctuary Pages</h4>
+          <ul class="footer-links-list">
+            <li><a href="#home" class="footer-link">Home</a></li>
+            <li><a href="#about" class="footer-link">About & Philosophy</a></li>
+            <li><a href="#treatments" class="footer-link">Treatments & Protocols</a></li>
+            <li><a href="#spa-menu" class="footer-link">Digital Spa Menu</a></li>
+            <li><a href="#beauty" class="footer-link">L'Atelier Beauty</a></li>
+            <li><a href="#wellness" class="footer-link">Holistic Wellness</a></li>
+            <li><a href="#membership" class="footer-link">Privé Membership</a></li>
+            <li><a href="#contact" class="footer-link">Sanctuary Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Signature Treatments -->
+        <div>
+          <h4 class="footer-heading">Signature Care</h4>
+          <ul class="footer-links-list">
+            <li><a href="#treatments" class="footer-link">24K Cellular Gold Facial</a></li>
+            <li><a href="#treatments" class="footer-link">Volcanic Basalt Ritual</a></li>
+            <li><a href="#treatments" class="footer-link">Rose Quartz Silk Cocoon</a></li>
+            <li><a href="#treatments" class="footer-link">Japanese Head Spa</a></li>
+            <li><a href="#treatments" class="footer-link">Tibetan Soundwave Therapy</a></li>
+            <li><a href="#treatments" class="footer-link">Private Hydrothermal Suites</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter / Privé Dispatch -->
+        <div>
+          <h4 class="footer-heading">Privé Dispatch</h4>
+          <p style="font-size: 0.85rem; color: var(--text-light-muted); margin-bottom: 0.75rem;">
+            Receive seasonal botanical formulations, private invitations, and wellness monographs.
+          </p>
+          <form id="footerNewsletterForm" class="footer-newsletter-form">
+            <input type="email" class="footer-newsletter-input" placeholder="Your email address" required aria-label="Your email address for newsletter">
+            <button type="submit" class="footer-newsletter-btn" aria-label="Subscribe to newsletter">Join</button>
+          </form>
+          <div style="margin-top: 1.5rem;">
+            <button type="button" class="btn btn-gold btn-sm js-book-trigger" style="width: 100%;">
+              Book Appointment
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 Élyséen Sanctuary. All rights reserved. Registered Haute Beauté & Wellness.
+        </div>
+        <div style="display: flex; gap: 1.5rem;">
+          <a href="#home" class="footer-link">Privacy Policy</a>
+          <a href="#home" class="footer-link">Terms of Service</a>
+          <a href="#home" class="footer-link">Accessibility</a>
+          <a href="sitemap.xml" class="footer-link">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button type="button" id="scrollToTopBtn" class="scroll-to-top-btn" aria-label="Scroll back to top of the page">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M18 15l-6-6-6 6"/>
+    </svg>
+  </button>
+
+  <!-- Scripts -->
+  <script src="js/spa-data.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/booking-modal.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>

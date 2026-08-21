@@ -1,0 +1,308 @@
+/* ==========================================================================
+   ÉLYSÉEN SANCTUARY — DESIGN SYSTEM
+   Bespoke luxury tokens, typography, and foundational utilities.
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* Colors — Warm Luxury Editorial Palette */
+  --bg-primary: #FAF8F5;
+  --bg-secondary: #F4EFEA;
+  --bg-tertiary: #EBE3D8;
+  --bg-card: #FFFFFF;
+  --bg-translucent: rgba(250, 248, 245, 0.88);
+  --bg-dark: #161412;
+  --bg-dark-surface: #201D1A;
+  --bg-dark-card: #272420;
+
+  /* Gold & Metallic Accents */
+  --gold-light: #DFCAAB;
+  --gold-primary: #C5A880;
+  --gold-dark: #997A52;
+  --bronze: #7D613D;
+  --sage-muted: #829180;
+  --rose-taupe: #B89B93;
+
+  /* Typography Colors */
+  --text-primary: #1C1A17;
+  --text-secondary: #565048;
+  --text-muted: #877F76;
+  --text-light: #F7F4EE;
+  --text-light-muted: #B8B0A5;
+  --text-gold: #C5A880;
+
+  /* Borders */
+  --border-subtle: rgba(197, 168, 128, 0.22);
+  --border-medium: rgba(197, 168, 128, 0.45);
+  --border-dark: rgba(28, 26, 23, 0.08);
+  --border-light: rgba(247, 244, 238, 0.15);
+
+  /* Shadows */
+  --shadow-sm: 0 4px 12px rgba(28, 26, 23, 0.04);
+  --shadow-md: 0 12px 32px -8px rgba(28, 26, 23, 0.07);
+  --shadow-lg: 0 24px 48px -12px rgba(28, 26, 23, 0.1);
+  --shadow-gold: 0 10px 30px rgba(197, 168, 128, 0.22);
+  --shadow-dark: 0 20px 40px rgba(0, 0, 0, 0.4);
+
+  /* Typography Scale */
+  --font-serif-display: 'Cormorant Garamond', Georgia, serif;
+  --font-serif-monogram: 'Cinzel', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-sans-alt: 'Inter', sans-serif;
+
+  /* Spacing */
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+  --space-2xl: 6rem;
+  --space-3xl: 8.5rem;
+
+  /* Border Radius */
+  --radius-xs: 3px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 32px;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --transition-fast: 0.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --transition-smooth: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-slow: 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-cinematic: 1.1s cubic-bezier(0.19, 1, 0.22, 1);
+
+  /* Layout */
+  --container-max: 1360px;
+  --container-narrow: 1040px;
+  --header-height: 90px;
+  --header-height-shrink: 72px;
+}
+
+/* Base Reset & Box Sizing */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.68;
+  font-weight: 400;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Selection Color */
+::selection {
+  background-color: var(--gold-light);
+  color: var(--text-primary);
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif-display);
+  color: var(--text-primary);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+h1 {
+  font-size: clamp(2.6rem, 5.5vw, 4.8rem);
+  font-weight: 300;
+}
+
+h2 {
+  font-size: clamp(2rem, 3.8vw, 3.2rem);
+  font-weight: 400;
+}
+
+h3 {
+  font-size: clamp(1.4rem, 2.4vw, 2rem);
+}
+
+h4 {
+  font-size: 1.35rem;
+  font-family: var(--font-serif-display);
+}
+
+p {
+  color: var(--text-secondary);
+  font-size: 1.025rem;
+  font-weight: 350;
+  line-height: 1.75;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+  border: none;
+  outline: none;
+  background: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* Layout Containers */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: clamp(1.25rem, 3.5vw, 3rem);
+  padding-right: clamp(1.25rem, 3.5vw, 3rem);
+}
+
+.container-narrow {
+  width: 100%;
+  max-width: var(--container-narrow);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: clamp(1.25rem, 3.5vw, 3rem);
+  padding-right: clamp(1.25rem, 3.5vw, 3rem);
+}
+
+/* Standard Section Padding */
+.section-padding {
+  padding-top: clamp(4.5rem, 8vw, 7.5rem);
+  padding-bottom: clamp(4.5rem, 8vw, 7.5rem);
+}
+
+.section-padding-sm {
+  padding-top: clamp(3rem, 5vw, 4.5rem);
+  padding-bottom: clamp(3rem, 5vw, 4.5rem);
+}
+
+/* Section Header Typography Helpers */
+.section-header {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto clamp(2.5rem, 4.5vw, 4.5rem) auto;
+}
+
+.section-header.text-left {
+  text-align: left;
+  margin-left: 0;
+}
+
+.section-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+  color: var(--gold-dark);
+  font-weight: 600;
+  margin-bottom: 0.85rem;
+}
+
+.section-tag::before,
+.section-tag::after {
+  content: "";
+  display: inline-block;
+  width: 18px;
+  height: 1px;
+  background-color: var(--gold-primary);
+}
+
+.section-tag.no-after::after {
+  display: none;
+}
+
+.section-title {
+  margin-bottom: 1.1rem;
+}
+
+.section-title em {
+  font-style: italic;
+  font-family: var(--font-serif-display);
+  color: var(--gold-dark);
+  font-weight: 300;
+}
+
+.section-description {
+  font-size: 1.08rem;
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+/* Section Anchor Offset for Fixed Header */
+section[id] {
+  scroll-margin-top: calc(var(--header-height-shrink) + 16px);
+}
+
+/* Background Utility Classes */
+.bg-primary { background-color: var(--bg-primary); }
+.bg-secondary { background-color: var(--bg-secondary); }
+.bg-tertiary { background-color: var(--bg-tertiary); }
+.bg-dark {
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+}
+.bg-dark h1, .bg-dark h2, .bg-dark h3, .bg-dark h4 {
+  color: var(--text-light);
+}
+.bg-dark p {
+  color: var(--text-light-muted);
+}
+
+/* Luxury Divider */
+.luxury-divider {
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border-subtle) 20%, var(--border-subtle) 80%, transparent);
+  margin: 0;
+}
+
+/* Accessibility: Focus outlines */
+:focus-visible {
+  outline: 2px solid var(--gold-primary);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
