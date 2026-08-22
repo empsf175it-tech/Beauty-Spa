@@ -118,8 +118,12 @@
 
 .hero-cta-group .btn {
   width: 250px;
+  height: 54px;
   padding-left: 0;
   padding-right: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 }
 
 
@@ -249,6 +253,15 @@
   gap: 2rem;
 }
 
+@media (min-width: 1100px) {
+  .treatments-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .treatments-grid > :nth-child(5) {
+    grid-column-start: 2;
+  }
+}
+
 /* --------------------------------------------------------------------------
    HOME SECTION 4: SPA EXPERIENCE SHOWCASE
    -------------------------------------------------------------------------- */
@@ -257,6 +270,32 @@
   grid-template-columns: 1.1fr 0.9fr;
   gap: clamp(2.5rem, 5vw, 5rem);
   align-items: center;
+}
+
+.experience-visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.experience-image-wrap {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--border-subtle);
+  position: relative;
+}
+
+.experience-visual img,
+.experience-image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
 }
 
 .experience-features-list {
@@ -619,10 +658,15 @@
 
 .benefit-card {
   background-color: var(--bg-card);
-  padding: 2rem;
+  padding: 2rem 1.5rem;
   border-radius: var(--radius-xs);
   border: 1px solid var(--border-subtle);
   text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 270px;
   transition: transform var(--transition-smooth), box-shadow var(--transition-smooth), border-color var(--transition-smooth);
 }
 

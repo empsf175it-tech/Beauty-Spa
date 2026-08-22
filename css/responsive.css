@@ -55,6 +55,22 @@
     margin-right: auto;
   }
 
+  .footer-top-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem 2rem;
+  }
+
+  .footer-brand-col,
+  .footer-top-grid > div:nth-child(4) {
+    grid-column: 1 / -1;
+  }
+
+  .footer-heading {
+    text-align: left;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
   .section-tag {
     display: flex;
     justify-content: center;
@@ -115,6 +131,7 @@
   .member-benefits-grid {
     display: flex;
     flex-wrap: wrap;
+    align-items: stretch;
     justify-content: center;
     gap: 1.75rem;
   }
@@ -122,11 +139,18 @@
   .benefit-card {
     flex: 1 1 220px;
     max-width: calc(33.333% - 1.25rem);
+    min-height: 270px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
   }
 
   .team-grid {
     display: flex;
     flex-wrap: wrap;
+    align-items: stretch;
     justify-content: center;
     gap: 2rem;
   }
@@ -134,11 +158,13 @@
   .team-card {
     flex: 1 1 280px;
     max-width: calc(50% - 1rem);
+    height: auto;
   }
 
   .treatment-subgroup-grid {
     display: flex;
     flex-wrap: wrap;
+    align-items: stretch;
     justify-content: center;
     gap: 2rem;
   }
@@ -146,11 +172,13 @@
   .treatment-subgroup-grid .treatment-card {
     flex: 1 1 320px;
     max-width: calc(50% - 1rem);
+    height: auto;
   }
 
   .beauty-services-grid {
     display: flex;
     flex-wrap: wrap;
+    align-items: stretch;
     justify-content: center;
     gap: 2rem;
   }
@@ -158,12 +186,14 @@
   .beauty-services-grid .treatment-card {
     flex: 1 1 320px;
     max-width: calc(50% - 1rem);
+    height: auto;
   }
 
   .wellness-pillars-grid,
   .membership-plans-grid {
     display: flex;
     flex-wrap: wrap;
+    align-items: stretch;
     justify-content: center;
     gap: 2rem;
   }
@@ -172,6 +202,7 @@
   .membership-plans-grid .membership-card {
     flex: 1 1 320px;
     max-width: calc(50% - 1rem);
+    height: auto;
   }
 
   .split-category-grid {
@@ -207,6 +238,8 @@
 
   .hero-cta-group .btn {
     width: 100%;
+    height: auto;
+    min-height: 52px;
   }
 
   .btn {
@@ -233,13 +266,14 @@
   }
 
   .footer-top-grid {
-    grid-template-columns: 1fr;
-    gap: 2.5rem;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem 1.25rem;
   }
 
   .footer-bottom {
     flex-direction: column;
-    text-align: center;
+    align-items: flex-start;
+    text-align: left;
     gap: 0.75rem;
   }
 
